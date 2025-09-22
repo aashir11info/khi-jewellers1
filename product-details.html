@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Khai Accessories</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="checkout.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="checkout-page">
+
+
+
+  
+  <header>
+    <div class="logo">KHAI <span>ACCESSORIES</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="shop.html" class="active">Shop <i class="fa-solid fa-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="event.html">Event Jewellery</a></li>
+            <li><a href="normal.html">Normal Jewellery</a></li>
+         
+          </ul>
+        </li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="checkout-container">
+    <h2>Shine brighter with Khai Accessories</h2>
+    <p class="subtitle">Complete your order below</p>
+
+    <form action="checkout.html" class="checkout-form">
+
+      
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1">
+
+      
+      <label for="location">Delivery Location:</label>
+      <input type="text" id="location" name="location" placeholder="Enter your city & address" required>
+
+      
+      <label for="contact">Contact Number:</label>
+      <input type="tel" id="contact" name="contact" placeholder="e.g. +92 312 000 0000" required>
+
+      
+      <div class="payment-options">
+        <p>Choose Payment Method:</p>
+        <label>
+          <input type="radio" name="payment" value="bank" required>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" width="60" alt="Visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" width="60" alt="PayPal">
+        </label>
+        <br>
+        <label>
+          <input type="radio" name="payment" value="cod">
+          <i class="fa-solid fa-truck"></i> Cash on Delivery
+        </label>
+      </div>
+
+      
+      <button type="submit" class="btn buy-now">Buy Now</button>
+    </form>
+  </section>
+
+  
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <p class="tagline">We create unique jewelry for those who appreciate proven quality and exquisite style.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+      <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="collection.html">Collections</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+         <a href="https://www.facebook.com/aashir.ahsan.12/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/__.aashirr.__/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Khai Accessories. All rights reserved ❤️.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
